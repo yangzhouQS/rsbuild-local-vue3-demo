@@ -1,0 +1,23 @@
+
+@prefix: cs_rebar;
+
+.@{prefix}_inner-container{
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+
+  .@{prefix}_inner-img{
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 9;
+  }
+
+  .@{prefix}_inner-canvas{
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 10;
+  }
+}
