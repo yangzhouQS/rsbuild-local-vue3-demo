@@ -12,10 +12,9 @@ export default defineComponent({
       init() {
         rebarCountRender = new RebarCountRender(containerRef.value!,{
           imgUrl: bgImg,
-          width: 616,
-          height: 408,
+          width: 390,
+          height: 644,
         });
-        // console.log(bebarCountRender);
       },
       clear() {
         rebarCountRender!.clear();

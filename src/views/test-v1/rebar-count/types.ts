@@ -6,12 +6,12 @@ export interface RebarCountRenderOptions {
   /**
    * 展示区域宽度
    */
-  width?: number;
+  width: number;
 
   /**
    * 展示区域高度
    */
-  height?: number;
+  height: number;
 
   /**
    * 背景颜色
